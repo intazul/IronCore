@@ -1,0 +1,8 @@
+{
+  "name": "MONOLITH — Strength, Form & Recovery",
+  "description": "Minimalist monochrome strength training, equipment-aware plate & dumbbell workout planner, macro & hydration recovery tracker, and strength analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
